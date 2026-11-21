@@ -213,7 +213,9 @@ jump to saved markers
 
     'abc[space][space][return]'.
 
-Go line up and inspect the end of the line, spaces are gone :O.   
+Go line up and inspect the end of the line, spaces are gone :O.
+
+Workarounds: After the two spaces, press Esc, then o. That opens the next line and keeps both spaces. You can also type 123\ and press Enter for the same rendered Markdown line break.
 
 ### Making an inherited theme with background removed
 
