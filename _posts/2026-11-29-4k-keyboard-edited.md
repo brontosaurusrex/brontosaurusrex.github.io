@@ -2,7 +2,7 @@
 published: true
 layout: post
 date: '2026-11-29 21:59 +0000'
-title: "4k keyboard ai repaired"
+title: "4k keyboard, fixed in post"
 tags: ai mine luv 
 ---
 An old Blender render, fixed in post:  
