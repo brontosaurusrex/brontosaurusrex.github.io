@@ -12,8 +12,10 @@ tags: misc luv
 [![good6](<https://imgpost.brontosaurusrex.workers.dev/i/660717ce-2538-41fc-9bf7-86c18e08a1b0.avif>)](<https://imgpost.brontosaurusrex.workers.dev/i/162775bc-ab5b-4ce9-af4c-669bd3759045.avif>)
 [![good](<https://imgpost.brontosaurusrex.workers.dev/i/d0106e08-b25a-4cc4-ba6d-631c5cf57eb6.avif>)](<https://imgpost.brontosaurusrex.workers.dev/i/9a4d5de6-98ce-4419-97ff-6d29215a7edf.avif>)
 
-[Play here.](https://brontosaurusrex.github.io/artilleryDuel/v1/?pixel=1)
+[Play here.](/artilleryDuel/v1/?pixel=1)
 
 This is the single-player release. Pixel mode is for pros. Rookies can turn it off in the FX panel.
 
 Right-click to take control of the turret. Right-click again to exit aiming mode.
+
+[Dev version here.](/artilleryDuel/dev/?pixel=1)
