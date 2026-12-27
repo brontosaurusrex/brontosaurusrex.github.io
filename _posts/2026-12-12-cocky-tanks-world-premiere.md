@@ -19,3 +19,5 @@ This is the single-player release. Pixel mode is for pros. Rookies can turn it o
 Right-click to take control of the turret. Right-click again to exit aiming mode.
 
 [Dev version here.](/artilleryDuel/dev/?pixel=1)
+
+[Video preview.](https://youtu.be/SsxG4cmsfL4)
