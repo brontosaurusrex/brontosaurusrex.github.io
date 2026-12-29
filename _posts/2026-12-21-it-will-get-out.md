@@ -1,10 +1,12 @@
 ---
-published: true
+published: false
 layout: post
 date: '2026-12-21 19:49 +0000'
 title: "It will get out"
 tags: ai 
 ---
+
+NEEDS CLEAN UP.
 
 ## Who holds the key?
 
