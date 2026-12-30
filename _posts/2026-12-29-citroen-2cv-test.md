@@ -9,7 +9,7 @@ tags: misc blender mine
 
 Playing with blender via MCP, but not really getting great results.
 
-## more ai experiment
+## ai experiments
 
 I turned on motion blur in Blender to give the 2CV a sense of speed.
 
@@ -94,3 +94,11 @@ Forcing model to redo the image only from textual prompt fixes techical problems
 [![Spacek-text-levo](<https://imgpost.brontosaurusrex.workers.dev/i/e3c218d8-3682-49f6-a550-a043df149f30.avif>)](<https://imgpost.brontosaurusrex.workers.dev/i/c47c7e50-fe3d-4e0d-8fb4-89cbd7fae124.avif>){: data-pswp-width="1672" data-pswp-height="941"} [![Spacek-text-levo-2](<https://imgpost.brontosaurusrex.workers.dev/i/5609f41c-73b8-471d-85c5-82bd888b98f7.avif>)](<https://imgpost.brontosaurusrex.workers.dev/i/3ac32d0a-da28-4c6e-9013-0f1598abc366.avif>){: data-pswp-width="1672" data-pswp-height="941"}
 
 Kinda like the last one :)
+
+## winners are all imagen, no blender in use here with some film looks
+
+[![ArchivePlus](<https://imgpost.brontosaurusrex.workers.dev/i/514ef65a-d809-4bde-8e80-764d5d557afa.avif>)](<https://imgpost.brontosaurusrex.workers.dev/i/379531c8-0aa3-4e05-bbaf-beb7b85e87d7.avif>) [![Spacek-text-levo-2-ArchivePlus-clean](<https://imgpost.brontosaurusrex.workers.dev/i/bf33222f-8025-4deb-9f9b-9d0cecd8df64.avif>)](<https://imgpost.brontosaurusrex.workers.dev/i/6952c188-6fa5-4bfc-ac66-489f9ae9b2ff.avif>) [![Spacek-text-levo-ArchivePlus-clean](<https://imgpost.brontosaurusrex.workers.dev/i/7a61a4b9-c312-453d-a4fd-ad687e817d99.avif>)](<https://imgpost.brontosaurusrex.workers.dev/i/f938b3a9-7759-405a-bd6e-efff39cd32bf.avif>)
+
+## maybe this one, blender for car and the rest is imagen
+
+[![Spacek-Alpe-odsev-dehancer](<https://imgpost.brontosaurusrex.workers.dev/i/7851dfe3-a639-4cfa-9b18-76a3ad119ffb.avif>)](<https://imgpost.brontosaurusrex.workers.dev/i/9c591142-6657-4d65-8596-0abcd45c2717.avif>)
