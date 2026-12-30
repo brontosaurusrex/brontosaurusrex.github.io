@@ -1,7 +1,6 @@
 ---
 published: true
 layout: post
-photoswipe: true
 date: '2026-12-29 21:38 +0000'
 title: "Citroen 2CV, blender and imagen test"
 tags: misc blender mine 
