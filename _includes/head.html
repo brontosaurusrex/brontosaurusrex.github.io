@@ -49,4 +49,9 @@
   {% include collecttags.html %}
   {% endif %}
 
+  {% assign gallery_post = paginator.posts | where: "photoswipe", true | first %}
+  {% if page.photoswipe or gallery_post %}
+  <link rel="stylesheet" href="/public/js/photoswipe-5.4.4/photoswipe.css">
+  <script type="module" src="/public/js/post-gallery.js"></script>
+  {% endif %}
 </head>
